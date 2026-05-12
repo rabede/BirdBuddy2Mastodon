@@ -7,21 +7,23 @@ As Birdini, this script depends on [jhansche's pybirdbuddy](https://github.com/j
 
 # Setup Guide
 
+Prerequisite: Install [uv](https://docs.astral.sh/uv/getting-started/installation/) (fast Python package manager)
+
 1. Clone the repository
 
     `git clone https://github.com/rabede/BirdBuddy2Mastodon.git`
 
-2. CD into new directory, create and activate your python environment
+2. CD into new directory and create your python environment
 
     `cd BirdBuddy2Mastodon`
 
-    `python -m venv .venv`
+    `uv venv`
 
     `source .venv/bin/activate`
 
 3. Install dependencies
 
-    `python -m pip install -r requirements.txt`
+    `uv sync`
 
 4. Rename `.env template.txt` to `.env` and insert your credentials (Make sure to add `.env` to `.gitignore` before any pushing!)   
 
